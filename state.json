@@ -15,7 +15,7 @@
       "t": "2026-11-10T15:16:35.983367+01:00"
     }
   },
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "reports_sent": [
     14
   ],
@@ -23,8 +23,8 @@
   "snapshots": [
     {
       "h": "15:59",
-      "btc": 59257.1484375,
-      "score": 1,
+      "btc": 59860.30078125,
+      "score": -1,
       "regime": "💵➡️ dollar neutre / signaux mélangés",
       "signal": "BAS_NON_CONF",
       "lvl": null
