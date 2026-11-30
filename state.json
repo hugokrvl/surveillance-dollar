@@ -2,8 +2,8 @@
   "alerts": {
     "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-11-27",
-      "max": 1,
+      "date": "2026-11-30",
+      "max": 2,
       "min": 0
     },
     "reg_strong": "2026-11-18",
@@ -15,20 +15,25 @@
       "t": "2026-11-10T15:16:35.983367+01:00"
     }
   },
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "reports_sent": [
-    14
+    18
   ],
   "recap_sent": false,
   "snapshots": [
     {
-      "h": "15:59",
-      "btc": 59860.30078125,
-      "score": -1,
-      "regime": "💵➡️ dollar neutre / signaux mélangés",
+      "h": "19:17",
+      "btc": 58459.4609375,
+      "score": 2,
+      "regime": "💵↗️ dollar plutôt fort (non confirmé)",
       "signal": "BAS_NON_CONF",
-      "lvl": null
+      "lvl": 2
     }
   ],
-  "events": []
+  "events": [
+    {
+      "h": "19:17",
+      "text": "Forts achats de dollars (DXY +0.47%)"
+    }
+  ]
 }
