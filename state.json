@@ -2,33 +2,38 @@
   "alerts": {
     "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "max": 0,
-      "min": 0
+      "min": -1
     },
     "reg_strong": "2026-11-18",
     "rates": "2026-11-11",
     "oil": false,
-    "reg_weak": "2026-11-04",
+    "reg_weak": "2026-12-07",
     "accel": {
       "dir": 1,
       "t": "2026-11-10T15:16:35.983367+01:00"
     }
   },
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "reports_sent": [
-    16
+    18
   ],
   "recap_sent": false,
   "snapshots": [
     {
-      "h": "16:11",
-      "btc": 46113.71875,
-      "score": -1,
-      "regime": "💵➡️ dollar neutre / signaux mélangés",
+      "h": "19:23",
+      "btc": 48086.7890625,
+      "score": -3,
+      "regime": "💵⬇️ DOLLAR VENDU",
       "signal": "BAS_NON_CONF",
-      "lvl": null
+      "lvl": -1
     }
   ],
-  "events": []
+  "events": [
+    {
+      "h": "19:23",
+      "text": "Dollar VENDU confirmé (BTC 48 087 $)"
+    }
+  ]
 }
