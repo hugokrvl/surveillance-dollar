@@ -2,8 +2,8 @@
   "alerts": {
     "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-12-09",
-      "max": 0,
+      "date": "2026-12-10",
+      "max": 1,
       "min": 0
     },
     "reg_strong": "2026-11-18",
@@ -12,23 +12,28 @@
     "reg_weak": "2026-12-07",
     "accel": {
       "dir": 1,
-      "t": "2026-11-10T15:16:35.983367+01:00"
+      "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "reports_sent": [
-    20
+    8
   ],
   "recap_sent": false,
   "snapshots": [
     {
-      "h": "20:55",
-      "btc": 49827.2109375,
-      "score": -1,
-      "regime": "💵➡️ dollar neutre / signaux mélangés",
+      "h": "09:42",
+      "btc": 47974.37890625,
+      "score": 2,
+      "regime": "💵↗️ dollar plutôt fort (non confirmé)",
       "signal": "BAS_NON_CONF",
-      "lvl": 0
+      "lvl": 1
     }
   ],
-  "events": []
+  "events": [
+    {
+      "h": "09:42",
+      "text": "⚡ Le dollar ACCÉLÈRE À LA HAUSSE (+0.31% en 2 h)"
+    }
+  ]
 }
