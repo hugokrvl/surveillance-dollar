@@ -15,25 +15,9 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-10",
-  "reports_sent": [
-    8
-  ],
-  "recap_sent": false,
-  "snapshots": [
-    {
-      "h": "09:42",
-      "btc": 47974.37890625,
-      "score": 2,
-      "regime": "💵↗️ dollar plutôt fort (non confirmé)",
-      "signal": "BAS_NON_CONF",
-      "lvl": 1
-    }
-  ],
-  "events": [
-    {
-      "h": "09:42",
-      "text": "⚡ Le dollar ACCÉLÈRE À LA HAUSSE (+0.31% en 2 h)"
-    }
-  ]
+  "date": "2026-12-12",
+  "reports_sent": [],
+  "recap_sent": true,
+  "snapshots": [],
+  "events": []
 }
