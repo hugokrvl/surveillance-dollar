@@ -4,10 +4,10 @@
     "pressure": {
       "date": "2026-12-17",
       "max": 0,
-      "min": -1
+      "min": -2
     },
     "reg_strong": "2026-11-18",
-    "rates": "2026-11-11",
+    "rates": "2026-12-17",
     "oil": false,
     "reg_weak": "2026-12-07",
     "accel": {
@@ -17,7 +17,8 @@
   },
   "date": "2026-12-17",
   "reports_sent": [
-    12
+    12,
+    18
   ],
   "recap_sent": false,
   "snapshots": [
@@ -28,7 +29,24 @@
       "regime": "💵↘️ dollar plutôt faible (non confirmé)",
       "signal": "BAS_NON_CONF",
       "lvl": -1
+    },
+    {
+      "h": "18:59",
+      "btc": 46242.48046875,
+      "score": -2,
+      "regime": "💵↘️ dollar plutôt faible (non confirmé)",
+      "signal": "BAS_NON_CONF",
+      "lvl": -2
     }
   ],
-  "events": []
+  "events": [
+    {
+      "h": "18:59",
+      "text": "Fortes ventes de dollars (DXY -0.43%)"
+    },
+    {
+      "h": "18:59",
+      "text": "Taux 10 ans +8 pb"
+    }
+  ]
 }
