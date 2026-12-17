@@ -2,9 +2,9 @@
   "alerts": {
     "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-12-10",
-      "max": 1,
-      "min": 0
+      "date": "2026-12-17",
+      "max": 0,
+      "min": -1
     },
     "reg_strong": "2026-11-18",
     "rates": "2026-11-11",
@@ -15,9 +15,20 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-13",
-  "reports_sent": [],
-  "recap_sent": true,
-  "snapshots": [],
+  "date": "2026-12-17",
+  "reports_sent": [
+    12
+  ],
+  "recap_sent": false,
+  "snapshots": [
+    {
+      "h": "13:19",
+      "btc": 45711.44921875,
+      "score": -2,
+      "regime": "💵↘️ dollar plutôt faible (non confirmé)",
+      "signal": "BAS_NON_CONF",
+      "lvl": -1
+    }
+  ],
   "events": []
 }
