@@ -17,13 +17,22 @@
   },
   "date": "2026-12-19",
   "reports_sent": [
-    12
+    12,
+    16
   ],
   "recap_sent": false,
   "snapshots": [
     {
       "h": "12:27",
       "btc": 47202.5,
+      "score": -1,
+      "regime": "💵➡️ dollar neutre / signaux mélangés",
+      "signal": "BAS_NON_CONF",
+      "lvl": null
+    },
+    {
+      "h": "17:00",
+      "btc": 47178.94140625,
       "score": -1,
       "regime": "💵➡️ dollar neutre / signaux mélangés",
       "signal": "BAS_NON_CONF",
