@@ -17,13 +17,22 @@
   },
   "date": "2026-12-23",
   "reports_sent": [
-    14
+    14,
+    20
   ],
   "recap_sent": false,
   "snapshots": [
     {
       "h": "14:03",
       "btc": 47209.33984375,
+      "score": 3,
+      "regime": "💵⬆️ DOLLAR ACHETÉ",
+      "signal": "SHORT",
+      "lvl": 1
+    },
+    {
+      "h": "20:35",
+      "btc": 47054.21875,
       "score": 3,
       "regime": "💵⬆️ DOLLAR ACHETÉ",
       "signal": "SHORT",
