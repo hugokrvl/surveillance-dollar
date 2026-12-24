@@ -1,9 +1,9 @@
 {
   "alerts": {
-    "signal": "SHORT",
+    "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-12-23",
-      "max": 1,
+      "date": "2026-12-24",
+      "max": 0,
       "min": 0
     },
     "reg_strong": "2026-12-23",
@@ -15,38 +15,25 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "reports_sent": [
-    14,
-    20
+    14
   ],
   "recap_sent": false,
   "snapshots": [
     {
-      "h": "14:03",
-      "btc": 47209.33984375,
-      "score": 3,
-      "regime": "💵⬆️ DOLLAR ACHETÉ",
-      "signal": "SHORT",
-      "lvl": 1
-    },
-    {
-      "h": "20:35",
-      "btc": 47054.21875,
-      "score": 3,
-      "regime": "💵⬆️ DOLLAR ACHETÉ",
-      "signal": "SHORT",
-      "lvl": 1
+      "h": "14:12",
+      "btc": 48513.62109375,
+      "score": -2,
+      "regime": "💵↘️ dollar plutôt faible (non confirmé)",
+      "signal": "BAS_NON_CONF",
+      "lvl": 0
     }
   ],
   "events": [
     {
-      "h": "14:03",
-      "text": "🔴 SIGNAL SHORT (BTC 47 209 $, avant : 🟡 Sous 76k SANS confirmation dollar)"
-    },
-    {
-      "h": "14:03",
-      "text": "Dollar ACHETÉ confirmé (BTC 47 209 $)"
+      "h": "14:12",
+      "text": "🟡 Sous 76k SANS confirmation dollar (BTC 48 514 $, avant : 🔴 SIGNAL SHORT)"
     }
   ]
 }
