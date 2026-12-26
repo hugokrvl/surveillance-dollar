@@ -15,28 +15,19 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "reports_sent": [
-    14,
-    20
+    12
   ],
   "recap_sent": false,
   "snapshots": [
     {
-      "h": "14:00",
-      "btc": 50247.1484375,
-      "score": -2,
-      "regime": "💵↘️ dollar plutôt faible (non confirmé)",
-      "signal": "BAS_NON_CONF",
-      "lvl": -1
-    },
-    {
-      "h": "20:16",
-      "btc": 49384.4609375,
-      "score": -1,
+      "h": "13:23",
+      "btc": 49208.73046875,
+      "score": 1,
       "regime": "💵➡️ dollar neutre / signaux mélangés",
       "signal": "BAS_NON_CONF",
-      "lvl": -1
+      "lvl": null
     }
   ],
   "events": []
