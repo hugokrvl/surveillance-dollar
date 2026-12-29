@@ -1,6 +1,6 @@
 {
   "alerts": {
-    "signal": "BAS_NON_CONF",
+    "signal": "SHORT",
     "pressure": {
       "date": "2026-12-29",
       "max": 0,
@@ -19,7 +19,7 @@
   "reports_sent": [
     14
   ],
-  "recap_sent": false,
+  "recap_sent": true,
   "snapshots": [
     {
       "h": "15:29",
