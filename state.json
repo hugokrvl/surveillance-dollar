@@ -1,13 +1,13 @@
 {
   "alerts": {
-    "signal": "SHORT",
+    "signal": "BAS_NON_CONF",
     "pressure": {
-      "date": "2026-12-31",
-      "max": 1,
+      "date": "2027-01-01",
+      "max": 0,
       "min": 0
     },
     "reg_strong": "2026-12-28",
-    "rates": "2026-12-31",
+    "rates": "2027-01-01",
     "oil": false,
     "reg_weak": "2026-12-24",
     "accel": {
@@ -15,25 +15,29 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "reports_sent": [
     14
   ],
-  "recap_sent": true,
+  "recap_sent": false,
   "snapshots": [
     {
-      "h": "14:51",
-      "btc": 50864.25,
+      "h": "15:28",
+      "btc": 49222.01171875,
       "score": 1,
       "regime": "💵➡️ dollar neutre / signaux mélangés",
       "signal": "BAS_NON_CONF",
-      "lvl": 1
+      "lvl": 0
     }
   ],
   "events": [
     {
-      "h": "14:51",
-      "text": "Taux 10 ans +9 pb"
+      "h": "15:28",
+      "text": "🟡 Sous 76k SANS confirmation dollar (BTC 49 222 $, avant : 🔴 SIGNAL SHORT)"
+    },
+    {
+      "h": "15:28",
+      "text": "Taux 10 ans +14 pb"
     }
   ]
 }
