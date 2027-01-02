@@ -15,29 +15,20 @@
       "t": "2026-12-10T09:42:35.642511+01:00"
     }
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "reports_sent": [
-    14
+    12
   ],
-  "recap_sent": true,
+  "recap_sent": false,
   "snapshots": [
     {
-      "h": "15:28",
-      "btc": 49222.01171875,
+      "h": "13:58",
+      "btc": 46951.0,
       "score": 1,
       "regime": "💵➡️ dollar neutre / signaux mélangés",
       "signal": "BAS_NON_CONF",
-      "lvl": 0
+      "lvl": null
     }
   ],
-  "events": [
-    {
-      "h": "15:28",
-      "text": "🟡 Sous 76k SANS confirmation dollar (BTC 49 222 $, avant : 🔴 SIGNAL SHORT)"
-    },
-    {
-      "h": "15:28",
-      "text": "Taux 10 ans +14 pb"
-    }
-  ]
+  "events": []
 }
